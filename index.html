@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dojonary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Dojonary</h1>
+    <input type="text" placeholder="Search...">
+    <button id="loginBtn">Login</button>
+  </header>
+
+  <main>
+    <!-- Primer bloque -->
+    <div class="card">
+      <h2>Ninja</h2>
+      <p><em>Sustantivo</em></p>
+      <p>Plural: <em>Ninjas</em></p>
+      <p>
+        Un practicante experto en el 
+        <a href="#" onclick="showInfo('ninjutsu')">Arte japonés del ninjutsu</a>
+      </p>
+      <button class="likeBtn" onclick="addLike(0)">13 likes</button>
+    </div>
+
+    <!-- Segundo bloque -->
+    <div class="card">
+      <h2>ninja</h2>
+      <p><em>noun</em></p>
+      <p>Plural: <em>ninjas</em></p>
+      <p>
+        Un <a href="#" onclick="showInfo('programmer')">programador</a> 
+        quien analiza los problemas con un enfoque zen
+      </p>
+      <button class="likeBtn" onclick="addLike(1)">37 likes</button>
+    </div>
+
+    <!-- Bloque lateral -->
+    <aside>
+      <h3>Dojonary lo defines TÚ</h3>
+      <button id="addDefBtn">Agrega la definicion</button>
+    </aside>
+  </main>
+
+  <!-- Divs con información extra -->
+  <section id="infoSection">
+    <div id="ninjutsu" class="info-box">
+      <h3>Arte japonés del ninjutsu</h3>
+      <p>Ninjutsu es un antiguo arte marcial japonés enfocado en técnicas de sigilo, espionaje y supervivencia.</p>
+    </div>
+
+    <div id="programmer" class="info-box">
+      <h3>Programador</h3>
+      <p>Un programador es una persona que escribe y mantiene el código de programas y sistemas de software.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
